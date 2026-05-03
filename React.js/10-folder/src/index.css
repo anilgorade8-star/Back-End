@@ -1,0 +1,13 @@
+* {
+  margin: 0px;
+  padding: 0px;
+  box-sizing: border-box;
+
+}
+
+input,
+button {
+  padding: 10px;
+  margin: 10px;
+  border-radius: 10px;
+}

@@ -1,0 +1,32 @@
+<%- include("include/head.ejs")%>
+<%- include("include/style.ejs")%>
+
+
+    <body>
+        <div class="container">
+            <h1>Dice Roll</h1>
+            <p>Try your luck! If you roll a 6, you get an extra turn.</p>
+
+            <div class="dice-value">
+                <%= rolldic %>
+            </div>
+
+            <% if (rolldic==6) { %>
+                <div class="dice-msg">
+                    🎉 Incredible! You rolled a 6!
+                </div>
+                <% } %>
+
+                    <div style="margin-top: 2rem;">
+                        <button class="btn" onclick="location.reload()">Roll Again</button>
+                    </div>
+
+                    <div style="margin-top: 2rem;">
+                        <a href="/" style="color: var(--text-muted); text-decoration: none; font-size: 0.875rem;">← Back
+                            to
+                            Home</a>
+                    </div>
+        </div>
+    </body>
+
+    </html>

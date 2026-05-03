@@ -1,0 +1,44 @@
+<%- include("include/head.ejs")%>
+<%- include("include/style.ejs")%>
+
+
+<body>
+    <div class="container">
+        <img src="<%= data.profilePic %>" alt="<%= data.username %>" class="profile-pic">
+        <h1>
+            <%= data.fullName %>
+        </h1>
+        <p>@<%= data.username %>
+        </p>
+        <p style="font-style: italic;">
+            <%= data.bio %>
+        </p>
+
+        <div class="stats">
+            <div class="stat-item">
+                <span>
+                    <%= data.followers %>
+                </span>
+                <label>Followers</label>
+            </div>
+            <div class="stat-item">
+                <span>
+                    <%= data.following %>
+                </span>
+                <label>Following</label>
+            </div>
+        </div>
+
+        <div style="display: flex; gap: 1rem; justify-content: center;">
+            <button class="btn">Follow</button>
+            <button class="btn"
+                style="background: var(--card-bg); border: 1px solid var(--glass-border);">Message</button>
+        </div>
+
+        <div style="margin-top: 2rem;">
+            <a href="/" style="color: var(--text-muted); text-decoration: none; font-size: 0.875rem;">← Back to Home</a>
+        </div>
+    </div>
+</body>
+
+</html>

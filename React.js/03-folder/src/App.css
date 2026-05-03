@@ -1,0 +1,42 @@
+* {
+  margin: 0px;
+  padding: 0px;
+  box-sizing: border-box;
+
+}
+
+html,
+body {
+  height: 100%;
+  width: 100%;
+  background-color: #ffffff;
+}
+
+.parent {
+  display: flex;
+  justify-content: center;
+  flex-direction: row;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.card {
+  margin: 30px;
+  padding: 20px;
+  text-align: center;
+  align-items: center;
+  height: 350px;
+  width: 300px;
+  color: #111;
+  border-radius: 10px;
+  background-color: #00000011;
+}
+
+
+.card img {
+  height: 150px;
+  width: 150px;
+  border-radius: 50%;
+  background-color: white;
+  margin-top: 10px;
+}

@@ -1,0 +1,69 @@
+{
+  "users": [
+    {
+      "id": "u123",
+      "username": "anil_dev",
+      "fullName": "Anil Kumar",
+      "profilePic": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ9e2jALrHAZD9oHryZ2NbhAHC31TAidlkR7w&s",
+      "bio": "Coding | Tech | Life 🚀",
+      "followers": 1200,
+      "following": 300
+    },
+    {
+      "id": "u124",
+      "username": "rahul_tech",
+      "fullName": "Rahul Sharma",
+      "profilePic": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQaZnF8ElwCzCgHGTNVnaElToLnw3zE4AgEVQ&s",
+      "bio": "JavaScript Lover 💻",
+      "followers": 800,
+      "following": 150
+    },
+    {
+      "id": "u125",
+      "username": "coder_girl",
+      "fullName": "Sneha Patel",
+      "profilePic": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQvF73PAxKzlXnR2NPQ_-A40e4WWCrtPhsuSg&s",
+      "bio": "Frontend Dev 🎨",
+      "followers": 950,
+      "following": 200
+    }
+  ],
+  "posts": [
+    {
+      "postId": "p101",
+      "userId": "u123",
+      "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSjtRGTcDN7Xk9JGqpkdE2GcRVHOl7LEZmm3g&s",
+      "caption": "Learning JSON like a pro 😎",
+      "likes": 150,
+      "comments": [
+        {
+          "userId": "u124",
+          "comment": "Nice bro 🔥"
+        },
+        {
+          "userId": "u125",
+          "comment": "Keep going 💯"
+        }
+      ],
+      "createdAt": "2026-04-20T10:30:00Z"
+    },
+    {
+      "postId": "p102",
+      "userId": "u124",
+      "imageUrl": "https://img.pikbest.com/png-images/20241022/stealth-masked-hacker-gaming-logo-for-gamers_10991543.png!w700wp",
+      "caption": "Debugging day 😅",
+      "likes": 90,
+      "comments": [],
+      "createdAt": "2026-04-21T14:00:00Z"
+    }
+  ],
+  "stories": [
+    {
+      "storyId": "s201",
+      "userId": "u125",
+      "imageUrl": "https://s3-alpha.figma.com/hub/file/2729744958/2a5758d6-4edb-4047-87bb-e6b94dbbbab0-cover.png",
+      "createdAt": "2026-04-22T08:00:00Z",
+      "expiresAt": "2026-04-23T08:00:00Z"
+    }
+  ]
+}
